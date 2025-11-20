@@ -1,0 +1,145 @@
+{
+  "id": "fragrance_list",
+  "type": "SharedSlice",
+  "name": "FragranceList",
+  "description": "FragranceList",
+  "variations": [
+    {
+      "id": "default",
+      "name": "Default",
+      "docURL": "...",
+      "version": "initial",
+      "description": "Default",
+      "imageUrl": "",
+      "primary": {
+        "heading_1": {
+          "type": "StructuredText",
+          "config": {
+            "label": "Heading_1",
+            "placeholder": "",
+            "allowTargetBlank": true,
+            "single": "heading1"
+          }
+        },
+        "body_1": {
+          "type": "StructuredText",
+          "config": {
+            "label": "body 1",
+            "placeholder": "",
+            "allowTargetBlank": true,
+            "multi": "paragraph"
+          }
+        },
+        "heading_2": {
+          "type": "StructuredText",
+          "config": {
+            "label": "Heading 2",
+            "placeholder": "",
+            "allowTargetBlank": true,
+            "single": "heading3"
+          }
+        },
+        "sub_heading": {
+          "type": "StructuredText",
+          "config": {
+            "label": "Sub Heading",
+            "placeholder": "",
+            "allowTargetBlank": true,
+            "single": "paragraph"
+          }
+        },
+        "body_2": {
+          "type": "StructuredText",
+          "config": {
+            "label": "Body 2",
+            "placeholder": "",
+            "allowTargetBlank": true,
+            "multi": "paragraph"
+          }
+        },
+        "heading_3": {
+          "type": "StructuredText",
+          "config": {
+            "label": "Heading 3",
+            "placeholder": "",
+            "allowTargetBlank": true,
+            "single": "heading5"
+          }
+        },
+        "icon_1": {
+          "type": "Image",
+          "config": {
+            "label": "Icon_1",
+            "constraint": {},
+            "thumbnails": []
+          }
+        },
+        "list_item_1": {
+          "type": "StructuredText",
+          "config": {
+            "label": "LIst_Item_1",
+            "placeholder": "",
+            "allowTargetBlank": true,
+            "single": "paragraph"
+          }
+        },
+        "icon_2": {
+          "type": "Image",
+          "config": {
+            "label": "Icon_2",
+            "constraint": {},
+            "thumbnails": []
+          }
+        },
+        "list_item_2": {
+          "type": "StructuredText",
+          "config": {
+            "label": "List_Item_2",
+            "placeholder": "",
+            "allowTargetBlank": true,
+            "multi": "paragraph,preformatted,heading1,heading2,heading3,heading4,heading5,heading6,strong,em,hyperlink,image,embed,list-item,o-list-item,rtl"
+          }
+        },
+        "button_1": {
+          "type": "Link",
+          "config": {
+            "label": "Button_1",
+            "placeholder": "",
+            "select": null,
+            "allowTargetBlank": true,
+            "allowText": true,
+            "repeat": false,
+            "variants": [
+              "Primary",
+              "Secondary"
+            ]
+          }
+        },
+        "button_2": {
+          "type": "Link",
+          "config": {
+            "label": "Button_2",
+            "placeholder": "",
+            "select": null,
+            "allowTargetBlank": true,
+            "allowText": true,
+            "repeat": false,
+            "variants": [
+              "Primary",
+              "Secondary"
+            ]
+          }
+        },
+        "image_2": {
+          "type": "Image",
+          "config": {
+            "label": "Image_2",
+            "constraint": {},
+            "thumbnails": []
+          }
+        }
+      },
+      "items": {}
+    }
+  ]
+}

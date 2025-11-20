@@ -1,0 +1,41 @@
+[
+	{
+		"__TYPE__": "SharedSliceContent",
+		"variation": "default",
+		"primary": {
+			"heading": {
+				"__TYPE__": "StructuredTextContent",
+				"value": [
+					{
+						"type": "heading1",
+						"content": {
+							"text": "Noise"
+						}
+					}
+				]
+			},
+			"body": {
+				"__TYPE__": "StructuredTextContent",
+				"value": [
+					{
+						"type": "paragraph",
+						"content": {
+							"text": "In labore in in sit sint ad minim nulla adipisicing ipsum eu ad. Consectetur consequat magna exercitation culpa fugiat pariatur velit aliqua esse dolore."
+						}
+					}
+				]
+			},
+			"button": {
+				"__TYPE__": "LinkContent",
+				"key": "5f5c8d63-db83-4f63-b93f-71ad58d61eae",
+				"value": {
+					"__TYPE__": "ExternalLink",
+					"url": "http://google.com",
+					"text": "water",
+					"variant": "Secondary"
+				}
+			}
+		},
+		"items": []
+	}
+]
